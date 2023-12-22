@@ -6,7 +6,8 @@ Getting Started
 First, ensure you've accessed the Anime Companion application through your web browser. Once you open the application, you'll be greeted with a clean, intuitive interface to start logging your anime.
 
 Home Page
-![image](https://github.com/nelsondca/DRQ/assets/96999074/924d7583-145d-4771-8061-28f17a6bdd7c)
+![image](https://github.com/nelsondca/DRQ/assets/96999074/dc273e4c-78c1-4074-b8d3-05c594e5fd75)
+
 
 Upon landing on the homepage, you'll be greeted by the "Top 3 Anime of the Week" section, showcasing popular anime titles that are trending. This dynamic feature keeps you informed about what's hot in the anime universe.
 
